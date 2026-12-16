@@ -1,0 +1,7 @@
+/* Review-preview only: banner, inert-form notice, muted disabled submit. */
+.review-banner{min-height:2.25rem;box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:.5rem;background:#f4d66d;color:#14263b;padding:.35rem .75rem;text-align:center;font:700 12px/1.3 var(--font-body,sans-serif);position:relative;z-index:10001}
+.review-banner a{color:#14263b;text-decoration:underline}
+.review-notice{background:#fff2c6;color:#14263b;padding:1rem;font-weight:700;margin:0 0 1rem}
+#pcw-contact-form button[type="submit"]{background:#9aa7b4;border-color:#9aa7b4;cursor:not-allowed;box-shadow:none}
+body.homepage .site-header:not(.scrolled){top:2.25rem}
+@media(max-width:600px){.review-banner{min-height:2.5rem;font-size:11px;padding:.4rem .65rem}}
