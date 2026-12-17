@@ -241,7 +241,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 /**
  * Backward-compatible estimate webhook submission.
- * Review preview: target intentionally neutered (submissions disabled).
+ * Target: https://161-97-173-78.sslip.io/webhook/pcw-estimate-request
  * Legacy keys remain unchanged; additional keys cover every displayed field.
  */
 async function handleFormSubmit(event) {
